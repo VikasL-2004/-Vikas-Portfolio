@@ -157,7 +157,7 @@ export const projects = [
     tags: ['React', 'JavaScript', 'Responsive UI'],
     description: 'A passionate Software Engineer and 2026 Computer Science graduate skilled in Java, React.js, and JavaScript.',
     detail: 'I build responsive web applications and practical solutions using modern technologies.Explore my projects, technical skills, certifications, and achievements.',
-    //link: 'https://vikasl-2004.github.io/React-TextUtil/'
+    link: 'https://vikasl-2004.github.io/-Vikas-Portfolio/'
   },
   {
     id: 'skillpath',
