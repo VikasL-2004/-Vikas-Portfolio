@@ -1,3 +1,4 @@
+
 import { useEffect, useRef } from 'react'
 import { createBrowserRouter, Link, Outlet, RouterProvider, useLocation } from 'react-router'
 import { Icon } from './components/Shared'
@@ -73,12 +74,25 @@ function NotFound() {
   return <section className="mx-auto max-w-312.5 px-5 py-20 sm:px-8 lg:px-10"><h1 className="font-display text-4xl font-bold">Page not found</h1><Link to="/" className="mt-4 inline-flex min-h-11 items-center gap-2 font-semibold text-accent"><Icon name="left" className="size-4" /> Back to portfolio</Link></section>
 }
 
-const router = createBrowserRouter([
-  { path: '/', Component: SiteLayout, children: [
-    ...pages.map(({ to, Component }) => to === '/' ? { index: true, Component } : { path: to.slice(1), Component }),
-    { path: '*', Component: NotFound },
-  ] },
-])
+const router = createBrowserRouter(
+  [
+    {
+      path: '/',
+      Component: SiteLayout,
+      children: [
+        ...pages.map(({ to, Component }) =>
+          to === '/'
+            ? { index: true, Component }
+            : { path: to.slice(1), Component }
+        ),
+        { path: '*', Component: NotFound },
+      ],
+    },
+  ],
+  {
+    basename: import.meta.env.BASE_URL,
+  }
+)
 
 export default function App() {
   return <RouterProvider router={router} />

@@ -107,7 +107,7 @@ function Portrait() {
             <span className="font-display text-[clamp(4rem,12vw,7rem)] leading-none font-bold tracking-[-.09em]">{profile.initials}<span aria-hidden="true">.</span></span>
             <span className="font-mono text-sm font-semibold">{profile.location}</span>
            <img
-  src="/Port3.jpeg"
+src={`${import.meta.env.BASE_URL}Port3.jpeg`}
   alt="Profile portrait"
   className="peer absolute inset-0 size-full object-cover object-center motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-[1.045]"
 />
