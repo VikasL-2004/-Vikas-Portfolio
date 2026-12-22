@@ -1,0 +1,11 @@
+{
+  "title": "Vikas Nanasaheb Lagad — Software Engineer",
+  "description": "Portfolio of Vikas Nanasaheb Lagad, a software engineer based in Maharashtra, India. Explore his projects, education, certifications, and achievements.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
