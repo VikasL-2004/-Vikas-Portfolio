@@ -11,7 +11,7 @@ export default function AboutPage() {
     <section
       id="about-top"
       aria-labelledby="about-page-title"
-      className="mx-auto max-w-[1140px] px-5 pt-7 pb-16 sm:px-8 lg:px-10"
+      className="mx-auto max-w-285 px-5 pt-7 pb-16 sm:px-8 lg:px-10"
     >
       <Link
         to="/"
@@ -66,7 +66,7 @@ export default function AboutPage() {
       <div className="mt-6 grid gap-5 md:grid-cols-[1.15fr_1fr]">
         <section
           aria-labelledby="approach-title"
-          className="rounded-[24px] border border-line bg-white p-6 sm:p-8"
+          className="rounded-3xl border border-line bg-white p-6 sm:p-8"
         >
           <h2 id="approach-title" className="font-display text-2xl font-bold">
             How I work
@@ -78,7 +78,7 @@ export default function AboutPage() {
 
         <section
           aria-labelledby="toolkit-title"
-          className="rounded-[24px] border border-line bg-white p-6 sm:p-8"
+          className="rounded-3xl border border-line bg-white p-6 sm:p-8"
         >
           <h2 id="toolkit-title" className="font-display text-2xl font-bold">
             My toolkit
@@ -97,7 +97,7 @@ export default function AboutPage() {
 
       <section
         aria-labelledby="about-work-title"
-        className="mt-6 rounded-[24px] border border-line bg-white p-6 sm:p-8"
+        className="mt-6 rounded-3xl border border-line bg-white p-6 sm:p-8"
       >
         <div className="flex flex-wrap items-center justify-between gap-x-4">
           <h2 id="about-work-title" className="font-display text-2xl font-bold">
@@ -132,7 +132,7 @@ export default function AboutPage() {
 
       <section
         aria-labelledby="about-connect-title"
-        className="mt-6 w-full min-w-0 rounded-[24px] border border-line bg-soft/55 p-6 sm:p-8"
+        className="mt-6 w-full min-w-0 rounded-3xl border border-line bg-soft/55 p-6 sm:p-8"
       >
         <h2
           id="about-connect-title"

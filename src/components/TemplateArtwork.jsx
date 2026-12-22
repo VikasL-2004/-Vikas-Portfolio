@@ -68,7 +68,7 @@ export default function TemplateArtwork({ id }) {
   const [tint, ink, title] = themes[id] ?? themes.sprint
 
   return (
-    <svg aria-hidden="true" viewBox="0 0 360 198" className="block aspect-[360/198] w-full motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-[1.045]">
+    <svg aria-hidden="true" viewBox="0 0 360 198" className="block aspect-360/198 w-full motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-[1.045]">
       <rect width="360" height="198" fill={tint} />
       <circle cx="306" cy="15" r="83" fill={ink} opacity=".10" />
       <rect x="32" y="28" width="296" height="156" rx="10" fill="white" stroke={ink} strokeOpacity=".35" />
