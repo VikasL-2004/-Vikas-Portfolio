@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,600;1,700&family=Manrope:wght@400;500;600;700;800&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Manrope', sans-serif;
+  --font-display: 'Fraunces', Georgia, serif;
+  --color-accent: #6135a6;
+  --color-accent-hover: #49247f;
+  --color-muted: #574d65;
+  --color-ink: #231a31;
+  --color-soft: #f3eafa;
+  --color-line: #e2d5eb;
+  --background-image-red-blue: linear-gradient(120deg, #ffe0e0 0%, #fff6f5 38%, #edf6ff 65%, #d4e9ff 100%);
+  --background-image-page-wash: linear-gradient(180deg, #edf6ff 0%, #fff0f0 50%, #edf6ff 100%);
+  --color-night: #131a31;
+  --color-night-muted: #e0e6f5;
+  --color-night-accent: #fbcbd4;
+  --background-image-night-wash: radial-gradient(ellipse at 96% 34%, #2e4879 0%, transparent 54%), linear-gradient(125deg, #32233d 0%, #161c34 49%, #182848 100%);
+  --ease-reveal: cubic-bezier(.2, .7, .2, 1);
+  --animate-rise: rise-in 460ms var(--ease-reveal) both;
+  --animate-preview: preview-in 340ms var(--ease-reveal) both;
+  --animate-veil: veil-in 260ms ease-out both;
+  --animate-trace: trace-in 950ms var(--ease-reveal) both;
+  --animate-chart-fill: chart-fill 890ms var(--ease-reveal) both;
+  --animate-studio-mark: studio-mark 820ms var(--ease-reveal) both;
+
+  @keyframes rise-in {
+    from { opacity: 0; translate: 0 12px; }
+    to { opacity: 1; translate: 0 0; }
+  }
+
+  @keyframes preview-in {
+    from { opacity: 0; translate: 0 16px; scale: .975; }
+    to { opacity: 1; translate: 0 0; scale: 1; }
+  }
+
+  @keyframes veil-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  @keyframes trace-in {
+    from { stroke-dashoffset: 1; }
+    to { stroke-dashoffset: 0; }
+  }
+
+  @keyframes chart-fill {
+    from { clip-path: inset(0 100% 0 0); opacity: 0; }
+    to { clip-path: inset(0 0 0 0); opacity: 1; }
+  }
+
+  @keyframes studio-mark {
+    from { opacity: 0; rotate: -40deg; scale: .68; }
+    to { opacity: 1; rotate: 0deg; scale: 1; }
+  }
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: #f8faff var(--background-image-page-wash) no-repeat;
+    color: var(--color-ink);
+  }
+
+  :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
