@@ -16,7 +16,7 @@ const projectLinks = {
   'Code Hub': 'https://github.com/VikasL-2004/code-hub',
   'Habit-Tracker': 'https://github.com/VikasL-2004/Habit-Tracker',
   'ChatBot with Multiple PDFs': 'https://github.com/VikasL-2004/ChatBot-with-Multiple-PDFs',
-  'MY-Portfolio': 'https://github.com/123/portfolio',
+  'MY-Portfolio': 'https://vikasl-2004.github.io/-Vikas-Portfolio/',
 }
 
 const achievements = [
