@@ -54,13 +54,6 @@ export default function AboutPage() {
           </dl>
         </div>
 
-        <Link
-          to="/resume"
-          className="inline-flex min-h-11 w-fit items-center gap-2 rounded-lg bg-accent px-4 text-sm font-bold text-white hover:bg-accent-hover"
-        >
-          <Icon name="file" className="size-4" />
-          View résumé
-        </Link>
       </div>
 
       <div className="mt-6 grid gap-5 md:grid-cols-[1.15fr_1fr]">
