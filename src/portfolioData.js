@@ -14,7 +14,7 @@ export const profile = {
   portrait: '',
   summary: 'I’m an early-career software engineer with a background in Computer Science and Design Engineering and an interest in building responsive web applications.',
   bio: 'I enjoy turning an idea into something people can use, from the first layout to the last keyboard interaction. My focus is on fast, accessible interfaces with a little personality.',
-resumePdf: `${import.meta.env.BASE_URL}Vikas_Resume.pdf`,}
+resumePdf: `${import.meta.env.BASE_URL}Vikas_Lagad.pdf`,}
 
 export const profileFacts = [
   { label: 'Location', value: profile.location },

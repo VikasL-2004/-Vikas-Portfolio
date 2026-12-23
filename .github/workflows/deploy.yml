@@ -3,6 +3,7 @@ name: Deploy portfolio to GitHub Pages
 on:
   push:
     branches:
+      - "main_master"
       - "VikasL-2004/Study_verse"
   workflow_dispatch:
 

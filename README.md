@@ -32,7 +32,7 @@ Page layouts are in [`src/pages/`](src/pages/), shared UI is in [`src/components
 
 ### 3. Manage images and résumé files
 
-Vite copies files from `public/` to the root of `dist/`. For example, `public/Vikas_Resume.pdf` is served at `/Vikas_Resume.pdf`. Files left in `public/` are publicly downloadable, even if the UI does not link to them. `.gitignore` does not stop Vite from copying them.
+Vite copies files from `public/` to the root of `dist/`. For example, `public/Vikas_Lagad.pdf` is served at `/Vikas_Lagad.pdf`. Files left in `public/` are publicly downloadable, even if the UI does not link to them. `.gitignore` does not stop Vite from copying them.
 
 The home page requests the portrait at `/Port3.jpeg`; put that image in `public/Port3.jpeg` so it is included in production builds. Before publishing, remove unused or private files from `public/`, including `sample-resume.pdf` and the empty `Photo.png` if they are not intended to be public.
 
